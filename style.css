@@ -1,0 +1,41 @@
+/* Estilo Tradicional / Editorial para Escola Bíblica */
+:root {
+  --slidev-theme-primary: #1b365d;
+  --accent-gold: #b45309;
+  --accent-gold-light: #fef3c7;
+  --bg-cream: #fdfbf7;
+  --text-dark: #1f2937;
+  --text-muted: #4b5563;
+}
+
+.slidev-layout {
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.font-serif-title {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.slidev-layout ul {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.slidev-layout li {
+  margin-bottom: 0.28rem;
+  line-height: 1.32;
+}
+
+.slidev-layout strong {
+  color: #1b365d;
+}
+
+/* Remove a barra de menu flutuante e o diálogo Goto da frente dos slides */
+#slide-container > .absolute.bottom-0.left-0,
+#slidev-goto-dialog {
+  display: none !important;
+}
